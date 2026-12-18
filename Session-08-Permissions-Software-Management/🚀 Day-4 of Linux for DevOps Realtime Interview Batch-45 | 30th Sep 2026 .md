@@ -116,7 +116,7 @@ Security best practices require passwords to expire periodically (e.g., every 60
 ## 4. Operating System Patching & Maintenance
 
 ### 4.1 What is Patching?
-- **Definition**: The process of applying updates to installed packages, software libraries, and the operating system kernel to resolve security vulnerabilities (Common Vulnerabilities and Exposures - CVEs), fix bugs, and enhance system stability.
+- **Definition**: The process of putting small code updates onto your system to fix bugs close security holes,or add minor improvements.
 - **Key Commands (Debian/Ubuntu)**:
   ```bash
   # Step 1: Update repository package indexes
