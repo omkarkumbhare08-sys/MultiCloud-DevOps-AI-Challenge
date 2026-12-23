@@ -270,7 +270,7 @@ Must be protected
 
 **Answer:**
 
-A **Public Key** can be shared publicly and is used for encryption or signature verification.
+A **Public Key** A publice key locks messages or checks signatures .
 
 A **Private Key** must be kept secret and is used for decryption or creating digital signatures.
 
