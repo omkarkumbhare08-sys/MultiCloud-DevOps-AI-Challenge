@@ -146,16 +146,26 @@ The `.gitlab-ci.yml` used in the session contained two stages, explained by stud
 ```yaml
 stages:
   - build
+  - test
   - deploy
 
-deploy_website:
+build_job:
+  stage: build
+  script:
+    - echo "Building application..."
+    - echo "Build completed"
+
+test_job:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - echo "Tests passed"
+
+deploy_job:
   stage: deploy
   script:
-    - mkdir public
-    - cp index.html public/
-  artifacts:
-    paths:
-      - public
+    - echo "Deploying application..."
+    - echo "Deployment completed"
   rules:
     - if: '$CI_COMMIT_BRANCH == "main"'
 ```
