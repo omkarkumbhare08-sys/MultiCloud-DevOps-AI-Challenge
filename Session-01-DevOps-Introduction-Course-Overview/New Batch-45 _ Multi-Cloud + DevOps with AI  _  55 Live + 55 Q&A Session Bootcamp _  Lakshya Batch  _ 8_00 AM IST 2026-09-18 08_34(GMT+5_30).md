@@ -21,7 +21,7 @@ The session marked the official launch of Batch 45, a two-and-a-half-month inten
 
 ## Session Conduct & Behavioral Expectations
 
-- **Camera on:** Students strongly encouraged to join with cameras enabled — builds confidence, helps peers recognize each other, and improves the learning environment. 
+- **Camera on:** all time on comera Students strongly encouraged to join with cameras enabled — builds confidence, helps peers recognize each other, and improves the learning environment. 
 - **Mute discipline:** All participants must stay muted by default; use **spacebar to unmute** when speaking; raise hand to signal intent to talk. 
 - **Q&A cadence:** Every 10–15 minutes, Vikas will pause for Q&A before moving to the next topic. 
 - **Notes:** Students instructed to bring **pen and paper** for handwritten notes; notes will be useful across all 55 sessions for revision and interview prep. 
